@@ -1,0 +1,1 @@
+Next week: bug fixes (getting the stylesheet to work) and getting links at the bottom of the page to direct you to different pages of the web server.
