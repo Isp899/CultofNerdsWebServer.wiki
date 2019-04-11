@@ -1,0 +1,1 @@
+The Cult of Nerds Web Server is a project I am creating for my friends and me to geek out on.
